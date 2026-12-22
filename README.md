@@ -1,6 +1,6 @@
 <p align="center"></p>
   
-![](https://64.media.tumblr.com/bf77a33907433e96aab815c7b48d3b76/30ca472b9895918d-f0/s1280x1920/5d26969993b27e8678f6016dd26d84b85abe4438.jpg)
+<img width="273" height="181" alt="1000122118" src="https://github.com/user-attachments/assets/ecc286cf-b49e-431c-94c4-50b8e7c7e04d" />
 
 <p align="center">i am null</p>
 <p align="center">he/him only, sapphic bigender</p>
